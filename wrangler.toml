@@ -1,0 +1,11 @@
+name = "make-your-own-captcha"
+main = "worker.js"
+compatibility_date = "2026-05-08"
+
+[[kv_namespaces]]
+binding = "CAPTCHA_KV"
+id = "REPLACE_WITH_YOUR_KV_ID"
+
+[[r2_buckets]]
+binding = "CAPTCHA_BUCKET"
+bucket_name = "captcha-images"
